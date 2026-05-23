@@ -1,0 +1,9 @@
+{
+  "short_name": "LYFY Homes",
+  "name": "LYFY Homes — Kitchen Appliances",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#C8102E",
+  "background_color": "#0C0C0F"
+}
